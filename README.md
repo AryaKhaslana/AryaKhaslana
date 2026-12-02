@@ -19,7 +19,7 @@ Backend & Fullstack Software Engineer focused on scalable APIs, production web &
 <br />
 
 <div align="center">
-  <img src="./stack.svg?v=2" alt="Detailed Tech Stack" width="100%" />
+  <img src="./stack.svg?v=3" alt="Detailed Tech Stack" width="100%" />
 </div>
 
 ---

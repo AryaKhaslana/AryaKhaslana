@@ -78,13 +78,13 @@
 
       <g class="ln d6">
         <text x="36" y="260" class="dim">ai_agents</text>
-        <text x="176" y="260" class="val">9Router · MCP · Antigravity · Gemini API · Agentic AI Workflows</text>
+        <text x="176" y="260" class="val">9Router · MCP · Antigravity · Hermes Agent · Agentic AI Workflows</text>
       </g>
 
       <g class="ln d7">
         <text x="36" y="294" class="dim">sec_motion</text>
-        <text x="176" y="294" class="val">Burp Suite · Web CTF · GSAP · Framer Motion · Remotion · Arduino</text>
-        <rect class="cur" x="774" y="279" width="8" height="17" fill="#3fb950"/>
+        <text x="176" y="294" class="val">Burp Suite · Nmap · Wireshark · Framer Motion · Remotion</text>
+        <rect class="cur" x="692" y="279" width="8" height="17" fill="#3fb950"/>
       </g>
     </g>
   </g>
