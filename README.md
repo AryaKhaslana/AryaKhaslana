@@ -6,22 +6,20 @@
 
 Backend & Fullstack Software Engineer focused on scalable APIs, production web & mobile apps, and declarative Linux/NixOS environments. Working across Go, TypeScript, Node.js, PostgreSQL, Redis, Docker, and multi-provider Agentic AI workflows (MCP, 9Router, Antigravity).
 
-[LinkedIn](https://linkedin.com/in/aryachaka) · [Email](mailto:aryachakabrajawisesa@gmail.com) · [Instagram](https://instagram.com/brajachaka) · [GitHub](https://github.com/AryaKhaslana)
+[aryachakaa.vercel.app](https://aryachakaa.vercel.app) · [LinkedIn](https://linkedin.com/in/arya-wisesa) · [Instagram](https://instagram.com/br4jaa) · [aryachakabrajawisesa@gmail.com](mailto:aryachakabrajawisesa@gmail.com)
 
 ---
 
 ### core skills
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,ts,js,php,html,css,react,nextjs,tailwind,vite,nodejs,express,laravel,prisma,postgres,mysql,redis,supabase,firebase,linux,nix,docker,nginx,bash,git,github,githubactions,vercel,figma,vscode&perline=15&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,ts,js,php,html,css,react,nextjs,tailwind,vite,nodejs,express,laravel,prisma,postgres,mysql,redis,supabase,firebase,linux,nix,docker,nginx,bash,git,github,githubactions,vercel,figma,vscode&perline=15&theme=light" />
+<p align="left">
   <img src="https://skillicons.dev/icons?i=go,ts,js,php,html,css,react,nextjs,tailwind,vite,nodejs,express,laravel,prisma,postgres,mysql,redis,supabase,firebase,linux,nix,docker,nginx,bash,git,github,githubactions,vercel,figma,vscode&perline=15&theme=dark" alt="Core Skills" />
-</picture>
+</p>
 
-<br /><br />
+<br />
 
 <div align="center">
-  <img src="./stack.svg" alt="Detailed Tech Stack" width="100%" />
+  <img src="./stack.svg?v=2" alt="Detailed Tech Stack" width="100%" />
 </div>
 
 ---
