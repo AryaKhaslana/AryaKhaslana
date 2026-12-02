@@ -6,8 +6,6 @@
 
 Backend & Fullstack Software Engineer focused on scalable APIs, production web & mobile apps, and declarative Linux/NixOS environments. Working across Go, TypeScript, Node.js, PostgreSQL, Redis, Docker, and multi-provider Agentic AI workflows (MCP, 9Router, Antigravity).
 
-[aryachakaa.vercel.app](https://aryachakaa.vercel.app) · [LinkedIn](https://linkedin.com/in/arya-wisesa) · [Instagram](https://instagram.com/br4jaa) · [aryachakabrajawisesa@gmail.com](mailto:aryachakabrajawisesa@gmail.com)
-
 ---
 
 ### core skills
