@@ -1,12 +1,8 @@
 <div align="center">
-  <img src="./banner.svg" alt="Arya Chaka Braja Wisesa Banner" width="100%" />
+  <img src="./assets/hero-vinyl-kiana.png?v=1" alt="Arya Khaslana — Release No. AK-2026" width="100%" />
 </div>
 
-### about
-
-Backend & Fullstack Software Engineer focused on scalable APIs, production web & mobile apps, and declarative Linux/NixOS environments. Working across Go, TypeScript, Node.js, PostgreSQL, Redis, Docker, and multi-provider Agentic AI workflows (MCP, 9Router, Antigravity).
-
----
+<br />
 
 ### core skills
 
@@ -20,19 +16,13 @@ Backend & Fullstack Software Engineer focused on scalable APIs, production web &
   <img src="./stack.svg?v=3" alt="Detailed Tech Stack" width="100%" />
 </div>
 
----
+<br />
 
-### contribution pacman
+<div align="center">
+  <img src="./assets/divider-selected-work.png?v=1" alt="Selected Work — Kiana Kaslana Manga Panel" width="100%" />
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AryaKhaslana/AryaKhaslana/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AryaKhaslana/AryaKhaslana/output/pacman-contribution-graph.svg" />
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/AryaKhaslana/AryaKhaslana/output/pacman-contribution-graph.svg" />
-</picture>
-
----
-
-### selected work
+<br />
 
 <p align="center">
   <a href="https://github.com/AryaKhaslana/devpulse"><img src="./cards/devpulse.svg?v=1" alt="DevPulse" width="100%" /></a>
@@ -48,7 +38,17 @@ Backend & Fullstack Software Engineer focused on scalable APIs, production web &
   <a href="https://github.com/AryaKhaslana/ISCI-OrienaWeb"><img src="./cards/oriena.svg?v=1" alt="ISCI-OrienaWeb" width="100%" /></a>
 </p>
 
-<br />
+---
+
+### contribution pacman
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AryaKhaslana/AryaKhaslana/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AryaKhaslana/AryaKhaslana/output/pacman-contribution-graph.svg" />
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/AryaKhaslana/AryaKhaslana/output/pacman-contribution-graph.svg" />
+</picture>
+
+<br /><br />
 
 <div align="center">
   <img src="./footer.svg" alt="Now Playing & Comms" width="100%" />
