@@ -51,5 +51,5 @@
 <br /><br />
 
 <div align="center">
-  <img src="./footer.svg" alt="Now Playing & Comms" width="100%" />
+  <img src="./footer.svg?v=2" alt="Now Playing & Colophon" width="100%" />
 </div>
