@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 214" width="432" height="214" role="img" aria-label="NutrindoFlour — Official web profile and API for Tepung Terigu Life">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .title { font-size: 23px; font-weight: 700; fill: #F4F1EA; letter-spacing: -0.5px; }
+      .desc  { font-size: 13px; font-weight: 400; fill: #9DA7B3; }
+      .meta  { font-size: 11.5px; font-weight: 500; fill: #6E7B88; }
+      .cta   { font-size: 11.5px; font-weight: 600; fill: #34D399; }
+
+      @keyframes grainShift {
+        0%, 100% { opacity: 0.78; }
+        50%      { opacity: 1; }
+      }
+      .g-hi { animation: grainShift 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="432" height="214" rx="12" fill="#121A17" />
+
+  <!-- Minimalist Isometric Mill & Grain Architecture Motif (top-right) -->
+  <g transform="translate(292, 26)">
+    <rect x="0" y="0" width="112" height="68" rx="6" fill="#0B1310" />
+    <!-- Isometric mill diamond platform -->
+    <polygon points="56,16 88,34 56,52 24,34" fill="#152B22" />
+    <polygon points="56,52 88,34 88,42 56,60" fill="#0F211A" />
+    <polygon points="56,52 24,34 24,42 56,60" fill="#1C392D" />
+    <!-- Twin geometric flour silos -->
+    <rect x="41" y="18" width="12" height="22" rx="3" fill="#22B573" class="g-hi" />
+    <rect x="57" y="23" width="12" height="17" rx="3" fill="#E5D8BC" />
+  </g>
+
+  <text x="30" y="54" class="sans title">NutrindoFlour</text>
+
+  <text x="30" y="106" class="sans desc">Official web profile, 5-variant catalog,</text>
+  <text x="30" y="126" class="sans desc">nearest depot finder, and filtered review</text>
+  <text x="30" y="146" class="sans desc">API for Tepung Terigu Life.</text>
+
+  <text x="30" y="186" class="sans meta">React  ·  Express  ·  Redis  ·  Vercel</text>
+  <text x="402" y="186" text-anchor="end" class="sans cta">View repo</text>
+</svg>

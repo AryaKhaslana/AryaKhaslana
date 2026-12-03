@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 198" width="880" height="198" role="img" aria-label="DevPulse — Headless work ledger and Docker crash watchdog">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 27px; font-weight: 700; fill: #F4F1EA; letter-spacing: -0.6px; }
+      .desc  { font-size: 13.5px; font-weight: 400; fill: #9DA7B3; }
+      .meta  { font-size: 12px; font-weight: 500; fill: #6E7B88; }
+      .cta   { font-size: 12px; font-weight: 600; fill: #34D399; }
+      .node-txt { font-size: 10.5px; font-weight: 600; fill: #C9D1D9; }
+      .node-sub { font-size: 9px; font-weight: 500; fill: #6E7B88; }
+
+      @keyframes flow {
+        0%   { stroke-dashoffset: 260; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes wave {
+        0%   { stroke-dashoffset: 180; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .wire-pulse {
+        stroke-dasharray: 28 232;
+        animation: flow 3.4s linear infinite;
+      }
+      .ekg-pulse {
+        stroke-dasharray: 42 138;
+        animation: wave 2.8s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Main Card Surface (flat tone step, no noisy border or dot grid) -->
+  <rect x="0" y="0" width="880" height="198" rx="12" fill="#131920" />
+
+  <!-- Right Architectural Schematic Panel (subtle darker tonal inset) -->
+  <rect x="506" y="16" width="358" height="166" rx="8" fill="#0D1218" />
+
+  <!-- Left Editorial Content -->
+  <text x="34" y="54" class="sans title">DevPulse</text>
+
+  <text x="34" y="88" class="sans desc">Headless work ledger and container crash watchdog</text>
+  <text x="34" y="109" class="sans desc">reading the native Docker socket with ACID reporting.</text>
+
+  <text x="34" y="164" class="sans meta">Go 1.22  ·  Docker Socket  ·  PostgreSQL (pgx)  ·  Cron</text>
+  <text x="476" y="164" text-anchor="end" class="sans cta">View repo</text>
+
+  <!-- Right Live System Schematic: docker.sock -> watchdog -> postgres -->
+  <!-- Base connecting conduits -->
+  <path d="M 616 64 L 658 64" stroke="#222D38" stroke-width="2" fill="none" stroke-linecap="round" />
+  <path d="M 746 64 L 778 64 L 778 114" stroke="#222D38" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Animated traveling signal pulse along docker.sock -> watchdog -> postgres -->
+  <path d="M 616 64 L 658 64 L 746 64 L 778 64 L 778 114" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="wire-pulse" />
+
+  <!-- Node 1: docker.sock -->
+  <rect x="526" y="40" width="90" height="48" rx="6" fill="#161F28" />
+  <text x="571" y="61" text-anchor="middle" class="mono node-txt">docker.sock</text>
+  <text x="571" y="76" text-anchor="middle" class="mono node-sub">events stream</text>
+
+  <!-- Node 2: watchdog -->
+  <rect x="658" y="40" width="88" height="48" rx="6" fill="#161F28" />
+  <text x="702" y="61" text-anchor="middle" class="mono node-txt">watchdog</text>
+  <text x="702" y="76" text-anchor="middle" class="mono node-sub">go daemon</text>
+
+  <!-- Node 3: pgx ledger -->
+  <rect x="704" y="114" width="136" height="48" rx="6" fill="#161F28" />
+  <text x="772" y="135" text-anchor="middle" class="mono node-txt">postgres / pgx</text>
+  <text x="772" y="150" text-anchor="middle" class="mono node-sub">acid work ledger</text>
+
+  <!-- Heartbeat monitor trace bottom-left of schematic -->
+  <path d="M 528 144 L 560 144 L 570 124 L 580 156 L 590 134 L 598 144 L 672 144" stroke="#1E2B34" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 528 144 L 560 144 L 570 124 L 580 156 L 590 134 L 598 144 L 672 144" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="ekg-pulse" />
+</svg>

@@ -30,20 +30,22 @@ Backend & Fullstack Software Engineer focused on scalable APIs, production web &
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/AryaKhaslana/AryaKhaslana/output/pacman-contribution-graph.svg" />
 </picture>
 
-<br /><br />
+---
 
-<div align="center">
-  <img src="./bento.svg" alt="System Architecture Dashboard" width="100%" />
-</div>
+### selected work
 
 <p align="center">
-  <a href="https://github.com/AryaKhaslana/devpulse"><img src="https://img.shields.io/badge/DevPulse-Systems%20%26%20Docker%20Watchdog-10B981?style=flat-square&logo=go&logoColor=white" /></a>
+  <a href="https://github.com/AryaKhaslana/devpulse"><img src="./cards/devpulse.svg?v=1" alt="DevPulse" width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AryaKhaslana/PocketPulse"><img src="./cards/pocketpulse.svg?v=1" alt="PocketPulse" width="49%" /></a>
   &nbsp;
-  <a href="https://github.com/AryaKhaslana/PocketPulse"><img src="https://img.shields.io/badge/PocketPulse-Personal%20Finance%20Ledger-3B82F6?style=flat-square&logo=postgresql&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://github.com/AryaKhaslana/ISCI-OrienaWeb"><img src="https://img.shields.io/badge/OrienaWeb-Artisan%20Bakery%20Frontend-F59E0B?style=flat-square&logo=react&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://github.com/AryaKhaslana/NutrindoFlour"><img src="https://img.shields.io/badge/NutrindoFlour-Life%20Flour%20Web%20%26%20API-0B6E41?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://github.com/AryaKhaslana/NutrindoFlour"><img src="./cards/nutrindo.svg?v=1" alt="NutrindoFlour" width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AryaKhaslana/ISCI-OrienaWeb"><img src="./cards/oriena.svg?v=1" alt="ISCI-OrienaWeb" width="100%" /></a>
 </p>
 
 <br />

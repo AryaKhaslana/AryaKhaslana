@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 214" width="432" height="214" role="img" aria-label="PocketPulse — Chat-first personal finance ledger">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .title { font-size: 23px; font-weight: 700; fill: #F4F1EA; letter-spacing: -0.5px; }
+      .desc  { font-size: 13px; font-weight: 400; fill: #9DA7B3; }
+      .meta  { font-size: 11.5px; font-weight: 500; fill: #6E7B88; }
+      .cta   { font-size: 11.5px; font-weight: 600; fill: #60A5FA; }
+
+      @keyframes barBreath {
+        0%, 100% { opacity: 0.72; }
+        50%      { opacity: 1; }
+      }
+      .b-act { animation: barBreath 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="432" height="214" rx="12" fill="#131920" />
+
+  <!-- Minimalist Double-Entry Ledger Column Geometry (top-right) -->
+  <g transform="translate(292, 26)">
+    <rect x="0" y="0" width="112" height="68" rx="6" fill="#0D1218" />
+    <!-- Balanced debit / credit geometric columns -->
+    <rect x="18" y="34" width="12" height="22" rx="2" fill="#233041" />
+    <rect x="36" y="20" width="12" height="36" rx="2" fill="#3B82F6" class="b-act" />
+    <rect x="54" y="28" width="12" height="28" rx="2" fill="#233041" />
+    <rect x="72" y="14" width="12" height="42" rx="2" fill="#60A5FA" />
+    <rect x="90" y="26" width="12" height="30" rx="2" fill="#233041" />
+  </g>
+
+  <text x="30" y="54" class="sans title">PocketPulse</text>
+
+  <text x="30" y="106" class="sans desc">Chat-first personal finance ledger built</text>
+  <text x="30" y="126" class="sans desc">for atomic settlement, allowances, and</text>
+  <text x="30" y="146" class="sans desc">a lightweight companion Mini App.</text>
+
+  <text x="30" y="186" class="sans meta">Go 1.25  ·  PostgreSQL  ·  Docker</text>
+  <text x="402" y="186" text-anchor="end" class="sans cta">View repo</text>
+</svg>
