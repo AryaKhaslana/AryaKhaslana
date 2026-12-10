@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-vinyl-kiana.png?v=1" alt="Arya Khaslana — Release No. AK-2026" width="100%" />
+  <img src="./assets/hero-vinyl-noah.png?v=1" alt="Arya Khaslana — Release No. AK-2026 · Noah Austin Edition" width="100%" />
 </div>
 
 <br />
@@ -19,7 +19,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider-selected-work.png?v=1" alt="Selected Work — Kiana Kaslana Manga Panel" width="100%" />
+  <img src="./assets/divider-selected-work-noah.png?v=1" alt="Selected Work — Noah Austin Manga Panel" width="100%" />
 </div>
 
 <br />
@@ -51,5 +51,5 @@
 <br /><br />
 
 <div align="center">
-  <img src="./footer.svg?v=2" alt="Now Playing & Colophon" width="100%" />
+  <img src="./footer.svg?v=3" alt="Now Playing & Colophon" width="100%" />
 </div>
