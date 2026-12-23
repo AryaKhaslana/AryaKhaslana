@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="78" viewBox="0 0 880 78" role="img" aria-label="Manga Colophon: Latest GitHub Activity">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="876" height="74" fill="#FAF8F5" stroke="#141414" stroke-width="1.8" />
+  <rect x="6" y="6" width="868" height="66" fill="none" stroke="#D6D1C8" stroke-width="0.9" />
+
+  <rect x="20" y="18" width="42" height="42" fill="none" stroke="#D92B2B" stroke-width="2" />
+  <rect x="23" y="21" width="36" height="36" fill="#D92B2B" />
+  <text x="41" y="37" fill="#FAF8F5" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1" class="serif">AK</text>
+  <text x="41" y="51" fill="#FAF8F5" font-size="8.5" font-weight="600" text-anchor="middle" letter-spacing="0.6" class="mono">2026</text>
+
+  <line x1="78" y1="17" x2="78" y2="61" stroke="#D6D1C8" stroke-width="1" />
+
+  <text x="94" y="31" fill="#5A5D64" font-size="9.5" font-weight="700" letter-spacing="1.2" class="mono">LATEST INK</text>
+  <text x="94" y="52" fill="#141414" font-size="14" font-weight="700" class="sans">FICTPACTCUP-Fsociety <tspan fill="#5A5D64" font-weight="400" font-size="12" class="mono">/ AryaKhaslana-patch-1</tspan></text>
+
+  <line x1="590" y1="17" x2="590" y2="61" stroke="#D6D1C8" stroke-width="1" />
+  <text x="608" y="31" fill="#5A5D64" font-size="9.5" font-weight="700" letter-spacing="1.2" class="mono">SIDOARJO, ID</text>
+  <text x="608" y="52" fill="#141414" font-size="12" font-weight="600" class="mono">42 repos · 51 followers</text>
+  <text x="858" y="31" fill="#D92B2B" font-size="9.5" font-weight="700" text-anchor="end" class="mono">SYNC 23 Dec 2026</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="144" viewBox="0 0 434 144" role="img" aria-label="Chapter 07: mage12-mobile">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Crisp Manga Panel Card (0px sharp border, zero glow) -->
+  <rect x="2" y="2" width="430" height="140" fill="#FAF8F5" stroke="#141414" stroke-width="1.6" />
+  <rect x="2" y="2" width="430" height="28" fill="#FFFFFF" />
+  <line x1="2" y1="30" x2="432" y2="30" stroke="#D6D1C8" stroke-width="1" />
+
+  <!-- Chapter Stamp -->
+  <rect x="2" y="2" width="34" height="28" fill="#141414" />
+  <text x="19" y="20" fill="#FAF8F5" font-size="11" font-weight="800" text-anchor="middle" class="mono">07</text>
+
+  <text x="46" y="20" fill="#5A5D64" font-size="9.5" font-weight="700" letter-spacing="1" class="mono">MOBILE · COMPETITION</text>
+  <text x="418" y="20" fill="#5A5D64" font-size="9.5" font-weight="600" text-anchor="end" class="mono">★ 1 · 09 Nov 2026</text>
+
+  <!-- Repo Title & Description -->
+  <text x="18" y="56" fill="#141414" font-size="18.5" font-weight="700" class="serif">mage12-mobile</text>
+  <text x="418" y="54" fill="#5A5D64" font-size="9.5" font-weight="700" text-anchor="end" letter-spacing="0.8" class="mono">READ CHAPTER</text>
+
+  <text x="18" y="78" fill="#141414" font-size="11.8" class="sans">TaniSync Smart Urban Farming Assistant built</text>
+  <text x="18" y="95" fill="#5A5D64" font-size="11.8" class="sans">with React Native. Features weather-based autom...</text>
+
+  <rect x="18" y="110" width="95.6" height="19" fill="#F1EDE6" stroke="#D6D1C8" stroke-width="0.9" />
+      <text x="65.8" y="123" fill="#141414" font-size="9.2" font-weight="600" text-anchor="middle" class="mono">React Native</text><rect x="119.6" y="110" width="82" height="19" fill="#F1EDE6" stroke="#D6D1C8" stroke-width="0.9" />
+      <text x="160.6" y="123" fill="#141414" font-size="9.2" font-weight="600" text-anchor="middle" class="mono">TypeScript</text><rect x="207.6" y="110" width="75.19999999999999" height="19" fill="#F1EDE6" stroke="#D6D1C8" stroke-width="0.9" />
+      <text x="245.2" y="123" fill="#141414" font-size="9.2" font-weight="600" text-anchor="middle" class="mono">Gemini AI</text>
+</svg>

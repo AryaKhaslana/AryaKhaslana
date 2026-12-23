@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="144" viewBox="0 0 434 144" role="img" aria-label="Chapter 05: portofolio-3d">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Crisp Manga Panel Card (0px sharp border, zero glow) -->
+  <rect x="2" y="2" width="430" height="140" fill="#FAF8F5" stroke="#141414" stroke-width="1.6" />
+  <rect x="2" y="2" width="430" height="28" fill="#FFFFFF" />
+  <line x1="2" y1="30" x2="432" y2="30" stroke="#D6D1C8" stroke-width="1" />
+
+  <!-- Chapter Stamp -->
+  <rect x="2" y="2" width="34" height="28" fill="#141414" />
+  <text x="19" y="20" fill="#FAF8F5" font-size="11" font-weight="800" text-anchor="middle" class="mono">05</text>
+
+  <text x="46" y="20" fill="#5A5D64" font-size="9.5" font-weight="700" letter-spacing="1" class="mono">WEBGL · MOTION</text>
+  <text x="418" y="20" fill="#5A5D64" font-size="9.5" font-weight="600" text-anchor="end" class="mono">★ 0 · 16 Dec 2026</text>
+
+  <!-- Repo Title & Description -->
+  <text x="18" y="56" fill="#141414" font-size="18.5" font-weight="700" class="serif">portofolio-3d</text>
+  <text x="418" y="54" fill="#5A5D64" font-size="9.5" font-weight="700" text-anchor="end" letter-spacing="0.8" class="mono">READ CHAPTER</text>
+
+  <text x="18" y="78" fill="#141414" font-size="11.8" class="sans">Interactive 3D web portfolio with</text>
+  <text x="18" y="95" fill="#5A5D64" font-size="11.8" class="sans">scroll-choreographed scenes and responsive moti...</text>
+
+  <rect x="18" y="110" width="48" height="19" fill="#F1EDE6" stroke="#D6D1C8" stroke-width="0.9" />
+      <text x="42" y="123" fill="#141414" font-size="9.2" font-weight="600" text-anchor="middle" class="mono">React</text><rect x="72" y="110" width="68.4" height="19" fill="#F1EDE6" stroke="#D6D1C8" stroke-width="0.9" />
+      <text x="106.2" y="123" fill="#141414" font-size="9.2" font-weight="600" text-anchor="middle" class="mono">Three.js</text><rect x="146.4" y="110" width="109.2" height="19" fill="#F1EDE6" stroke="#D6D1C8" stroke-width="0.9" />
+      <text x="201" y="123" fill="#141414" font-size="9.2" font-weight="600" text-anchor="middle" class="mono">Scroll Trigger</text>
+</svg>

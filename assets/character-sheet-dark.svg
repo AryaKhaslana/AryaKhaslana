@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Chapter 01: Character Sheet and Live GitHub Stats">
+  <defs>
+    <pattern id="tone-dark" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#8C919B" opacity="0.22" />
+    </pattern>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="504" height="232" fill="#0D1117" stroke="#ECE8DF" stroke-width="1.8" />
+  <rect x="514" y="2" width="364" height="232" fill="#0D1117" stroke="#ECE8DF" stroke-width="1.8" />
+  <rect x="515" y="3" width="362" height="36" fill="url(#tone-dark)" />
+
+  <rect x="2" y="2" width="504" height="36" fill="#12161E" />
+  <line x1="2" y1="38" x2="506" y2="38" stroke="#ECE8DF" stroke-width="1.2" />
+  <rect x="16" y="13" width="10" height="14" fill="#D92B2B" />
+  <text x="34" y="25" fill="#F0ECE3" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">CH. 01 : CHARACTER SHEET</text>
+  <text x="492" y="25" fill="#8C919B" font-size="9.5" font-weight="700" text-anchor="end" class="mono">FILE #AK-26</text>
+
+  
+    <text x="26" y="74" fill="#8C919B" font-size="10" font-weight="700" letter-spacing="1" class="mono">NAME</text>
+    <text x="112" y="74" fill="#F0ECE3" font-size="12.5" font-weight="500" class="sans">Arya Chaka (AryaKhaslana)</text>
+    <line x1="26" y1="83" x2="492" y2="83" stroke="#2B313C" stroke-width="0.7" />
+    <text x="26" y="100" fill="#8C919B" font-size="10" font-weight="700" letter-spacing="1" class="mono">BASE</text>
+    <text x="112" y="100" fill="#F0ECE3" font-size="12.5" font-weight="500" class="sans">SMK Telkom Sidoarjo, East Java</text>
+    <line x1="26" y1="109" x2="492" y2="109" stroke="#2B313C" stroke-width="0.7" />
+    <text x="26" y="126" fill="#8C919B" font-size="10" font-weight="700" letter-spacing="1" class="mono">FOCUS</text>
+    <text x="112" y="126" fill="#F0ECE3" font-size="12.5" font-weight="500" class="sans">Full-Stack Web, Rust Systems, 3D &amp; UI</text>
+    <line x1="26" y1="135" x2="492" y2="135" stroke="#2B313C" stroke-width="0.7" />
+    <text x="26" y="152" fill="#8C919B" font-size="10" font-weight="700" letter-spacing="1" class="mono">OS / WM</text>
+    <text x="112" y="152" fill="#F0ECE3" font-size="12.5" font-weight="500" class="sans">NixOS 26.05 Flakes · Niri (Wayland)</text>
+    <line x1="26" y1="161" x2="492" y2="161" stroke="#2B313C" stroke-width="0.7" />
+    <text x="26" y="178" fill="#8C919B" font-size="10" font-weight="700" letter-spacing="1" class="mono">MACHINE</text>
+    <text x="112" y="178" fill="#F0ECE3" font-size="12.5" font-weight="500" class="sans">ASUS K43SD (i3-2350M · 8 GB RAM)</text>
+    <line x1="26" y1="187" x2="492" y2="187" stroke="#2B313C" stroke-width="0.7" />
+    <text x="26" y="204" fill="#8C919B" font-size="10" font-weight="700" letter-spacing="1" class="mono">EDITOR</text>
+    <text x="112" y="204" fill="#F0ECE3" font-size="12.5" font-weight="500" class="sans">Helix (hx) · Git · Vercel</text>
+    
+
+  <line x1="514" y1="38" x2="878" y2="38" stroke="#ECE8DF" stroke-width="1.2" />
+  <text x="528" y="25" fill="#F0ECE3" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">GITHUB RECORD</text>
+  <text x="864" y="25" fill="#D92B2B" font-size="9.5" font-weight="700" text-anchor="end" class="mono">LIVE API</text>
+
+  
+      <rect x="524" y="56" width="160" height="72" fill="#12161E" stroke="#2B313C" stroke-width="1.1" />
+      <text x="536" y="76" fill="#8C919B" font-size="9" font-weight="700" letter-spacing="1" class="mono">PUBLIC REPOS</text>
+      <text x="536" y="103" fill="#F0ECE3" font-size="22" font-weight="800" class="serif">42</text>
+      <text x="536" y="118" fill="#8C919B" font-size="9.5" class="mono">39 original builds</text>
+      <rect x="696" y="56" width="160" height="72" fill="#12161E" stroke="#2B313C" stroke-width="1.1" />
+      <text x="708" y="76" fill="#8C919B" font-size="9" font-weight="700" letter-spacing="1" class="mono">FOLLOWERS</text>
+      <text x="708" y="103" fill="#F0ECE3" font-size="22" font-weight="800" class="serif">51</text>
+      <text x="708" y="118" fill="#8C919B" font-size="9.5" class="mono">GitHub community</text>
+      <rect x="524" y="138" width="160" height="72" fill="#12161E" stroke="#D92B2B" stroke-width="1.6" />
+      <text x="536" y="158" fill="#8C919B" font-size="9" font-weight="700" letter-spacing="1" class="mono">TOTAL STARS</text>
+      <text x="536" y="185" fill="#D92B2B" font-size="22" font-weight="800" class="serif">5</text>
+      <text x="536" y="200" fill="#8C919B" font-size="9.5" class="mono">across public repos</text>
+      <rect x="696" y="138" width="160" height="72" fill="#12161E" stroke="#2B313C" stroke-width="1.1" />
+      <text x="708" y="158" fill="#8C919B" font-size="9" font-weight="700" letter-spacing="1" class="mono">ACTIVE SINCE</text>
+      <text x="708" y="185" fill="#F0ECE3" font-size="22" font-weight="800" class="serif">2024</text>
+      <text x="708" y="200" fill="#8C919B" font-size="9.5" class="mono">shipping on Linux</text>
+</svg>
