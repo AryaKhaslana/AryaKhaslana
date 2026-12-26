@@ -10,7 +10,7 @@
   <line x1="2" y1="36" x2="878" y2="36" stroke="#141414" stroke-width="1.2" />
   <rect x="16" y="12" width="10" height="13" fill="#D92B2B" />
   <text x="34" y="23" fill="#141414" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">CH. 04 : 12-MONTH REPO PUSH RHYTHM</text>
-  <text x="862" y="23" fill="#5A5D64" font-size="9.5" font-weight="700" text-anchor="end" class="mono">REAL REPO PUSHED_AT · 26 Dec 2026</text>
+  <text x="862" y="23" fill="#5A5D64" font-size="9.5" font-weight="700" text-anchor="end" class="mono">REAL REPO PUSHED_AT · 27 Dec 2026</text>
 
   <line x1="26" y1="128" x2="854" y2="128" stroke="#D6D1C8" stroke-width="1" />
   
@@ -70,8 +70,8 @@
         <text x="736" y="146" fill="#141414" font-size="9.5" font-weight="700" text-anchor="middle" class="mono">NOV</text>
       </g>
       <g>
-        <rect x="784" y="65" width="40" height="63" fill="#141414" />
-        <text x="804" y="59" fill="#5A5D64" font-size="9.5" font-weight="700" text-anchor="middle" class="mono">6</text>
-        <text x="804" y="146" fill="#5A5D64" font-size="9.5" font-weight="700" text-anchor="middle" class="mono">DEC</text>
+        <rect x="784" y="54" width="40" height="74" fill="#D92B2B" />
+        <text x="804" y="48" fill="#D92B2B" font-size="9.5" font-weight="700" text-anchor="middle" class="mono">7</text>
+        <text x="804" y="146" fill="#141414" font-size="9.5" font-weight="700" text-anchor="middle" class="mono">DEC</text>
       </g>
 </svg>

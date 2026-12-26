@@ -47,11 +47,11 @@
   
       <rect x="524" y="56" width="160" height="72" fill="#FFFFFF" stroke="#D6D1C8" stroke-width="1.1" />
       <text x="536" y="76" fill="#5A5D64" font-size="9" font-weight="700" letter-spacing="1" class="mono">PUBLIC REPOS</text>
-      <text x="536" y="103" fill="#141414" font-size="22" font-weight="800" class="serif">42</text>
-      <text x="536" y="118" fill="#5A5D64" font-size="9.5" class="mono">39 original builds</text>
+      <text x="536" y="103" fill="#141414" font-size="22" font-weight="800" class="serif">43</text>
+      <text x="536" y="118" fill="#5A5D64" font-size="9.5" class="mono">40 original builds</text>
       <rect x="696" y="56" width="160" height="72" fill="#FFFFFF" stroke="#D6D1C8" stroke-width="1.1" />
       <text x="708" y="76" fill="#5A5D64" font-size="9" font-weight="700" letter-spacing="1" class="mono">FOLLOWERS</text>
-      <text x="708" y="103" fill="#141414" font-size="22" font-weight="800" class="serif">51</text>
+      <text x="708" y="103" fill="#141414" font-size="22" font-weight="800" class="serif">50</text>
       <text x="708" y="118" fill="#5A5D64" font-size="9.5" class="mono">GitHub community</text>
       <rect x="524" y="138" width="160" height="72" fill="#FFFFFF" stroke="#D92B2B" stroke-width="1.6" />
       <text x="536" y="158" fill="#5A5D64" font-size="9" font-weight="700" letter-spacing="1" class="mono">TOTAL STARS</text>
