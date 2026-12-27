@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-label="Persona 4 Social Link Projects">
+  <defs>
+    <pattern id="sl-stripes" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+      <rect width="28" height="28" fill="#111114"/>
+      <rect width="10" height="28" fill="#FFFFFF" fill-opacity="0.035"/>
+    </pattern>
+    <clipPath id="sl-clip"><rect x="0" y="0" width="1200" height="580" rx="10"/></clipPath>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
+      .pip { animation: pp 2.2s ease-in-out infinite; }
+      .nav-bob { animation: nb 3.8s ease-in-out infinite; }
+      @keyframes pp { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes nb { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#sl-clip)">
+    <rect width="1200" height="580" fill="#111114"/>
+    <rect width="1200" height="580" fill="url(#sl-stripes)"/>
+    <rect x="0.0" y="0" width="171.9" height="8" fill="#FF3B4E"/><rect x="171.4" y="0" width="171.9" height="8" fill="#FF8A00"/><rect x="342.9" y="0" width="171.9" height="8" fill="#FFD600"/><rect x="514.3" y="0" width="171.9" height="8" fill="#00C9A7"/><rect x="685.7" y="0" width="171.9" height="8" fill="#00B4F0"/><rect x="857.1" y="0" width="171.9" height="8" fill="#2F7CF6"/><rect x="1028.6" y="0" width="171.9" height="8" fill="#9B51E0"/>
+
+    <g transform="translate(46, 26)">
+      <rect x="6" y="6" width="320" height="40" fill="#FF3B4E" transform="skewX(-10)"/>
+      <rect x="0" y="0" width="320" height="40" fill="#FFD600" transform="skewX(-10)"/>
+      <text x="156" y="27" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#111114" letter-spacing="2">02 // SOCIAL LINKS</text>
+      <text x="346" y="26" class="mono" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.6">08 ARCANA · SELECTED REPOS</text>
+    </g>
+
+    <!-- Rise Navigator Cut-In Popup -->
+    <g class="nav-bob">
+      <g transform="translate(760, 18)">
+        <rect x="5" y="5" width="318" height="48" rx="4" fill="#FF3B4E" transform="skewX(-8)"/>
+        <rect x="0" y="0" width="318" height="48" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-8)"/>
+        <text x="20" y="20" class="mono" font-size="9.5" font-weight="700" fill="#FF3B4E" letter-spacing="1.4">RISE // NAVIGATOR</text>
+        <text x="20" y="37" class="sans" font-size="12.5" font-weight="900" fill="#111114">"8 Arcana detected! Check 'em out!"</text>
+      </g>
+      <g>
+        <clipPath id="rise-circ"><circle cx="1116" cy="46" r="32"/></clipPath>
+        <circle cx="1116" cy="46" r="35" fill="#FFD600" stroke="#111114" stroke-width="3"/>
+        <circle cx="1116" cy="46" r="32" fill="#FF3B4E"/>
+        <image href="data:image/png;base64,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" x="1084" y="14" width="64" height="64" clip-path="url(#rise-circ)" preserveAspectRatio="xMidYMin slice"/>
+        <circle cx="1116" cy="46" r="32" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      </g>
+    </g>
+
+    
+      <g transform="translate(44, 96)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#FF3B4E" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#FF3B4E" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#FF3B4E" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">0 · FOOL</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">RUST</text>
+
+        <!-- Glyph icon beside title -->
+        <circle cx="42" cy="48" r="11" fill="none" stroke="#FF3B4E" stroke-width="2.2"/><circle cx="42" cy="48" r="4" fill="#111114"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">LINTAS</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">Android-to-PC mirroring, private clipboard &amp; safe adb sync.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#FF3B4E" style="animation-delay:0.00s"/>
+      </g>
+
+      <g transform="translate(610, 96)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#FF8A00" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#FF8A00" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#FF8A00" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">I · MAGICIAN</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">RUST</text>
+
+        <!-- Glyph icon beside title -->
+        <polygon points="42,36 46,44 54,48 46,52 42,60 38,52 30,48 38,44" fill="#FF8A00"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">MCUDECK</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">Single-binary CLI &amp; MCP server for Arduino/ESP32.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#FF8A00" style="animation-delay:0.42s"/>
+      </g>
+
+      <g transform="translate(44, 212)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#9B51E0" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#9B51E0" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#9B51E0" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">IX · HERMIT</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">RUST/QML</text>
+
+        <!-- Glyph icon beside title -->
+        <polygon points="42,37 52,56 32,56" fill="none" stroke="#9B51E0" stroke-width="2.2"/><circle cx="42" cy="51" r="2.8" fill="#111114"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">QUOTADECK</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#9B51E0" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">Local-first AI usage monitor &amp; Wayland overlay.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#9B51E0" style="animation-delay:0.84s"/>
+      </g>
+
+      <g transform="translate(610, 212)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#00B4F0" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#00B4F0" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#00B4F0" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">XVI · TOWER</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">RN/KT</text>
+
+        <!-- Glyph icon beside title -->
+        <polygon points="40,36 48,36 42,47 50,47 38,60 42,50 35,50" fill="#00B4F0"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">SOLARPUSH</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#00B4F0" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">Offline SOS radar via 56-byte binary SMPv1 + BLE.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#00B4F0" style="animation-delay:1.26s"/>
+      </g>
+
+      <g transform="translate(44, 328)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#2F7CF6" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#2F7CF6" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#2F7CF6" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">XVII · STAR</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">TS/3D</text>
+
+        <!-- Glyph icon beside title -->
+        <polygon points="42.0,37.0 52.5,44.6 48.5,56.9 35.5,56.9 31.5,44.6" fill="#2F7CF6"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">CINESINEMA</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#2F7CF6" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">Interactive 3D cinema seat POV &amp; theater heatmap.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#2F7CF6" style="animation-delay:1.68s"/>
+      </g>
+
+      <g transform="translate(610, 328)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#00C9A7" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#00C9A7" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#00C9A7" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">VII · CHARIOT</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">GO/TS</text>
+
+        <!-- Glyph icon beside title -->
+        <polygon points="33,39 45,48 33,57 38,48" fill="#00C9A7"/><polygon points="43,39 53,48 43,57 47,48" fill="#111114"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">QUEUEPULSE</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#00C9A7" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">Zero-config job queue, SQLite DLQ &amp; live dashboard.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#00C9A7" style="animation-delay:2.10s"/>
+      </g>
+
+      <g transform="translate(44, 444)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#FF3B4E" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#FF3B4E" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#FF3B4E" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">XI · JUSTICE</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">GO</text>
+
+        <!-- Glyph icon beside title -->
+        <polygon points="42,37 52,48 42,59 32,48" fill="none" stroke="#FF3B4E" stroke-width="2.2"/><line x1="36" y1="48" x2="48" y2="48" stroke="#111114" stroke-width="2"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">DEVPULSE</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#FF3B4E" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">Commit ledger &amp; standup generator for PKL logs.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#FF3B4E" style="animation-delay:2.52s"/>
+      </g>
+
+      <g transform="translate(610, 444)">
+        <rect x="6" y="6" width="538" height="94" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="538" height="94" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="0" y="0" width="14" height="94" fill="#FF8A00" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <!-- Subtle diagonal corner notch -->
+        <polygon points="520,0 538,0 538,18" fill="#FF8A00" fill-opacity="0.22" transform="skewX(-4)"/>
+
+        <!-- Top Arcana ribbon -->
+        <rect x="26" y="10" width="132" height="20" fill="#FF8A00" transform="skewX(-8)"/>
+        <text x="90" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">X · FORTUNE</text>
+
+        <!-- Language chip -->
+        <rect x="424" y="10" width="96" height="22" fill="#111114" transform="skewX(-8)"/>
+        <text x="470" y="24.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="0.8">JS/WEB</text>
+
+        <!-- Glyph icon beside title -->
+        <circle cx="42" cy="48" r="10" fill="none" stroke="#FF8A00" stroke-width="2.2" stroke-dasharray="5 3"/><circle cx="42" cy="48" r="3.5" fill="#FF8A00"/>
+        <text x="64" y="54" class="sans" font-size="19.5" font-weight="900" fill="#111114" letter-spacing="1.1">INBISCOMITRAHUB</text>
+
+        <!-- Social Link Rank meter dots (clean middle-right slot, zero overlap) -->
+        <g transform="translate(8, 0)">
+          <text x="403" y="50.5" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#8C8C99" letter-spacing="0.8">SL</text>
+          <rect x="416" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="425.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="435" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="444.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="454" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="463.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="473" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="482.5" y="44" width="6.5" height="7" fill="#FF8A00" transform="skewX(-10)"/><rect x="492" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/><rect x="501.5" y="44" width="6.5" height="7" fill="#DDD9CE" transform="skewX(-10)"/>
+        </g>
+
+        <text x="28" y="78" class="sans" font-size="12" font-weight="600" fill="#52525E">FMCG supply-chain distribution &amp; merchant portal.</text>
+        <circle class="pip" cx="516" cy="74" r="4.2" fill="#FF8A00" style="animation-delay:2.94s"/>
+      </g>
+
+    <rect x="0" y="566" width="1200" height="14" fill="#FFD600"/>
+  </g>
+</svg>

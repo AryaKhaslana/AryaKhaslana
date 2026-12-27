@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img" aria-label="Midnight Channel Sign Off">
+  <defs>
+    <pattern id="ft-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#FFFFFF" fill-opacity="0.03"/>
+    </pattern>
+    <clipPath id="ft-clip"><rect x="0" y="0" width="1200" height="244" rx="10"/></clipPath>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
+      .spin { transform-origin: 600px 86px; animation: spn 18s linear infinite; }
+      .spark { animation: sp 2.2s ease-in-out infinite; }
+      .ticker { animation: tk 2s linear infinite; }
+      @keyframes spn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes sp { 0%, 100% { transform: scale(0.8); } 50% { transform: scale(1.25); } }
+      @keyframes tk { from { transform: translateX(0px); } to { transform: translateX(-28px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#ft-clip)">
+    <rect width="1200" height="244" fill="#111114"/>
+    <rect width="1200" height="244" fill="url(#ft-scan)"/>
+    <rect x="0.0" y="0" width="171.9" height="8" fill="#FF3B4E"/><rect x="171.4" y="0" width="171.9" height="8" fill="#FF8A00"/><rect x="342.9" y="0" width="171.9" height="8" fill="#FFD600"/><rect x="514.3" y="0" width="171.9" height="8" fill="#00C9A7"/><rect x="685.7" y="0" width="171.9" height="8" fill="#00B4F0"/><rect x="857.1" y="0" width="171.9" height="8" fill="#2F7CF6"/><rect x="1028.6" y="0" width="171.9" height="8" fill="#9B51E0"/>
+
+    <!-- Side decorative channel lines -->
+    <line x1="60" y1="86" x2="510" y2="86" stroke="#FFD600" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 8"/>
+    <line x1="690" y1="86" x2="1140" y2="86" stroke="#FFD600" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 8"/>
+
+    <g class="spin">
+      <polygon points="600,86 645.6,79.6 645.6,92.4" fill="#FF3B4E"/><polygon points="600,86 636.7,113.7 627.7,122.7" fill="#FF8A00"/><polygon points="600,86 606.4,131.6 593.6,131.6" fill="#FFD600"/><polygon points="600,86 572.3,122.7 563.3,113.7" fill="#00C9A7"/><polygon points="600,86 554.4,92.4 554.4,79.6" fill="#00B4F0"/><polygon points="600,86 563.3,58.3 572.3,49.3" fill="#2F7CF6"/><polygon points="600,86 593.6,40.4 606.4,40.4" fill="#9B51E0"/><polygon points="600,86 627.7,49.3 636.7,58.3" fill="#FF3B4E"/>
+    </g>
+    <rect x="566" y="62" width="68" height="48" rx="8" fill="#111114" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="600" y="92" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFD600">CH4</text>
+
+    <polygon class="spark" points="170.0,48.0 173.9,58.1 184.0,62.0 173.9,65.9 170.0,76.0 166.1,65.9 156.0,62.0 166.1,58.1" fill="#FFD600" style="transform-origin:170px 62px;animation-delay:0.2s;animation-duration:2.3s"/>
+    <polygon class="spark" points="250.0,133.0 252.5,139.5 259.0,142.0 252.5,144.5 250.0,151.0 247.5,144.5 241.0,142.0 247.5,139.5" fill="#00C9A7" style="transform-origin:250px 142px;animation-delay:0.9s;animation-duration:2.7s"/>
+    <polygon class="spark" points="1030.0,48.0 1033.9,58.1 1044.0,62.0 1033.9,65.9 1030.0,76.0 1026.1,65.9 1016.0,62.0 1026.1,58.1" fill="#FF3B4E" style="transform-origin:1030px 62px;animation-delay:0.5s;animation-duration:2.1s"/>
+    <polygon class="spark" points="950.0,133.0 952.5,139.5 959.0,142.0 952.5,144.5 950.0,151.0 947.5,144.5 941.0,142.0 947.5,139.5" fill="#00B4F0" style="transform-origin:950px 142px;animation-delay:1.3s;animation-duration:2.5s"/>
+
+    <g transform="translate(310, 140)">
+      <rect x="6" y="6" width="584" height="42" fill="#FF3B4E" transform="skewX(-10)"/>
+      <rect x="0" y="0" width="584" height="42" fill="#FFD600" transform="skewX(-10)"/>
+      <text x="288" y="28" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#111114" letter-spacing="2.8">SEEK THE TRUTH. SHIP THE CODE.</text>
+    </g>
+    <text x="600" y="210" text-anchor="middle" class="mono" font-size="10.5" fill="#FFFFFF" fill-opacity="0.72" letter-spacing="2.2">END OF BROADCAST // ARYACHAKAA.VERCEL.APP · @BR4JAA · @ARYAKHASLANA</text>
+
+    <rect x="0" y="232" width="1200" height="12" fill="#1A1A22"/>
+    <g class="ticker">
+      <path d="M -28 232 L -14 232 L -22 244 L -36 244 Z M 0 232 L 14 232 L 6 244 L -8 244 Z M 28 232 L 42 232 L 34 244 L 20 244 Z M 56 232 L 70 232 L 62 244 L 48 244 Z M 84 232 L 98 232 L 90 244 L 76 244 Z M 112 232 L 126 232 L 118 244 L 104 244 Z M 140 232 L 154 232 L 146 244 L 132 244 Z M 168 232 L 182 232 L 174 244 L 160 244 Z M 196 232 L 210 232 L 202 244 L 188 244 Z M 224 232 L 238 232 L 230 244 L 216 244 Z M 252 232 L 266 232 L 258 244 L 244 244 Z M 280 232 L 294 232 L 286 244 L 272 244 Z M 308 232 L 322 232 L 314 244 L 300 244 Z M 336 232 L 350 232 L 342 244 L 328 244 Z M 364 232 L 378 232 L 370 244 L 356 244 Z M 392 232 L 406 232 L 398 244 L 384 244 Z M 420 232 L 434 232 L 426 244 L 412 244 Z M 448 232 L 462 232 L 454 244 L 440 244 Z M 476 232 L 490 232 L 482 244 L 468 244 Z M 504 232 L 518 232 L 510 244 L 496 244 Z M 532 232 L 546 232 L 538 244 L 524 244 Z M 560 232 L 574 232 L 566 244 L 552 244 Z M 588 232 L 602 232 L 594 244 L 580 244 Z M 616 232 L 630 232 L 622 244 L 608 244 Z M 644 232 L 658 232 L 650 244 L 636 244 Z M 672 232 L 686 232 L 678 244 L 664 244 Z M 700 232 L 714 232 L 706 244 L 692 244 Z M 728 232 L 742 232 L 734 244 L 720 244 Z M 756 232 L 770 232 L 762 244 L 748 244 Z M 784 232 L 798 232 L 790 244 L 776 244 Z M 812 232 L 826 232 L 818 244 L 804 244 Z M 840 232 L 854 232 L 846 244 L 832 244 Z M 868 232 L 882 232 L 874 244 L 860 244 Z M 896 232 L 910 232 L 902 244 L 888 244 Z M 924 232 L 938 232 L 930 244 L 916 244 Z M 952 232 L 966 232 L 958 244 L 944 244 Z M 980 232 L 994 232 L 986 244 L 972 244 Z M 1008 232 L 1022 232 L 1014 244 L 1000 244 Z M 1036 232 L 1050 232 L 1042 244 L 1028 244 Z M 1064 232 L 1078 232 L 1070 244 L 1056 244 Z M 1092 232 L 1106 232 L 1098 244 L 1084 244 Z M 1120 232 L 1134 232 L 1126 244 L 1112 244 Z M 1148 232 L 1162 232 L 1154 244 L 1140 244 Z M 1176 232 L 1190 232 L 1182 244 L 1168 244 Z M 1204 232 L 1218 232 L 1210 244 L 1196 244 Z M 1232 232 L 1246 232 L 1238 244 L 1224 244 Z M 1260 232 L 1274 232 L 1266 244 L 1252 244 Z M 1288 232 L 1302 232 L 1294 244 L 1280 244 Z" fill="#FFD600"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Persona 4 Social Stats">
+  <defs>
+    <pattern id="st-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#111114" fill-opacity="0.06"/>
+    </pattern>
+    <pattern id="y-stripes" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+      <rect width="24" height="24" fill="#FFD600"/>
+      <rect width="8" height="24" fill="#FFFFFF" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="st-clip"><rect x="0" y="0" width="1200" height="360" rx="10"/></clipPath>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
+      .rot-ring { transform-origin: 928px 198px; animation: spin 26s linear infinite; }
+      .poly-breathe { transform-origin: 928px 198px; animation: pb 3.2s ease-in-out infinite; }
+      .seg-hot { animation: sh 1.6s ease-in-out infinite; }
+      .spark { animation: sp 2.3s ease-in-out infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes pb { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+      @keyframes sh { 0%, 100% { opacity: 1; } 50% { opacity: 0.42; } }
+      @keyframes sp { 0%, 100% { transform: scale(0.8); } 50% { transform: scale(1.22); } }
+    </style>
+  </defs>
+  <g clip-path="url(#st-clip)">
+    <rect width="1200" height="360" fill="#FAF8F2"/>
+    <rect width="1200" height="360" fill="url(#st-dots)"/>
+    <polygon points="710,0 1200,0 1200,360 660,360" fill="url(#y-stripes)"/>
+    <polygon points="702,0 710,0 660,360 652,360" fill="#FF3B4E"/>
+    <polygon points="710,0 726,0 676,360 660,360" fill="#111114"/>
+    <rect x="0" y="0" width="1200" height="360" fill="none" stroke="#111114" stroke-width="6"/>
+
+    <g transform="translate(46, 26)">
+      <rect x="5" y="5" width="256" height="38" fill="#FFD600" transform="skewX(-10)"/>
+      <rect x="0" y="0" width="256" height="38" fill="#111114" transform="skewX(-10)"/>
+      <text x="124" y="25" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#FFD600" letter-spacing="2">01 // SOCIAL STATS</text>
+      <text x="278" y="24" class="mono" font-size="11" font-weight="700" fill="#FF3B4E" letter-spacing="1.4">LVL UP EVERY COMMIT</text>
+    </g>
+
+    
+      <g transform="translate(52, 104)">
+        <rect x="-4" y="-14" width="600" height="39" fill="#111114" fill-opacity="0.055" transform="skewX(-8)"/>
+        <rect x="0" y="-10" width="8" height="31" fill="#FF3B4E" transform="skewX(-8)"/>
+        <text x="20" y="5" class="sans" font-size="13" font-weight="900" fill="#111114" letter-spacing="1.2">BACKEND</text>
+        <text x="20" y="20" class="mono" font-size="9" fill="#52525E">Express · Go · Prisma · PostGIS</text>
+
+        <!-- Segmented P4 Gauge Container -->
+        <rect x="214" y="-4" width="268" height="21" fill="#111114" transform="skewX(-12)"/>
+        
+        <rect x="220" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="220" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="245.5" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="245.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="271" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="271" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="296.5" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="296.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="322" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="322" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="347.5" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="347.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="373" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="373" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="398.5" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="398.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect class="seg-hot" x="424" y="0" width="21" height="13" fill="#FF3B4E" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        <rect x="424" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="449.5" y="0" width="21" height="13" fill="#2A2A35" transform="skewX(-12)" style="animation-delay:0.00s"/>
+        
+      
+
+        <!-- Rank Sticker -->
+        <g transform="translate(496, -5)">
+          <rect x="3" y="3" width="88" height="22" fill="#FF3B4E" fill-opacity="0.45" transform="skewX(-10)"/>
+          <rect x="0" y="0" width="88" height="22" fill="#111114" transform="skewX(-10)"/>
+          <text x="42" y="15" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#FF3B4E" letter-spacing="0.9">RANK MAX</text>
+        </g>
+      </g>
+
+      <g transform="translate(52, 152)">
+        <rect x="-4" y="-14" width="600" height="39" fill="#111114" fill-opacity="0.055" transform="skewX(-8)"/>
+        <rect x="0" y="-10" width="8" height="31" fill="#FF8A00" transform="skewX(-8)"/>
+        <text x="20" y="5" class="sans" font-size="13" font-weight="900" fill="#111114" letter-spacing="1.2">SYSTEMS</text>
+        <text x="20" y="20" class="mono" font-size="9" fill="#52525E">Rust · CLI · MCP · ADB</text>
+
+        <!-- Segmented P4 Gauge Container -->
+        <rect x="214" y="-4" width="268" height="21" fill="#111114" transform="skewX(-12)"/>
+        
+        <rect x="220" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="220" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="245.5" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="245.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="271" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="271" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="296.5" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="296.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="322" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="322" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="347.5" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="347.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="373" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="373" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="398.5" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="398.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect class="seg-hot" x="424" y="0" width="21" height="13" fill="#FF8A00" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        <rect x="424" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="449.5" y="0" width="21" height="13" fill="#2A2A35" transform="skewX(-12)" style="animation-delay:0.25s"/>
+        
+      
+
+        <!-- Rank Sticker -->
+        <g transform="translate(496, -5)">
+          <rect x="3" y="3" width="88" height="22" fill="#FF8A00" fill-opacity="0.45" transform="skewX(-10)"/>
+          <rect x="0" y="0" width="88" height="22" fill="#111114" transform="skewX(-10)"/>
+          <text x="42" y="15" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#FF8A00" letter-spacing="0.9">RANK 9</text>
+        </g>
+      </g>
+
+      <g transform="translate(52, 200)">
+        <rect x="-4" y="-14" width="600" height="39" fill="#111114" fill-opacity="0.055" transform="skewX(-8)"/>
+        <rect x="0" y="-10" width="8" height="31" fill="#00B4F0" transform="skewX(-8)"/>
+        <text x="20" y="5" class="sans" font-size="13" font-weight="900" fill="#111114" letter-spacing="1.2">SECURITY</text>
+        <text x="20" y="20" class="mono" font-size="9" fill="#52525E">SQLite WAL · Zeroize · Audits</text>
+
+        <!-- Segmented P4 Gauge Container -->
+        <rect x="214" y="-4" width="268" height="21" fill="#111114" transform="skewX(-12)"/>
+        
+        <rect x="220" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="220" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="245.5" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="245.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="271" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="271" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="296.5" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="296.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="322" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="322" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="347.5" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="347.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="373" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="373" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect class="seg-hot" x="398.5" y="0" width="21" height="13" fill="#00B4F0" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        <rect x="398.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="424" y="0" width="21" height="13" fill="#2A2A35" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        
+      
+        <rect x="449.5" y="0" width="21" height="13" fill="#2A2A35" transform="skewX(-12)" style="animation-delay:0.50s"/>
+        
+      
+
+        <!-- Rank Sticker -->
+        <g transform="translate(496, -5)">
+          <rect x="3" y="3" width="88" height="22" fill="#00B4F0" fill-opacity="0.45" transform="skewX(-10)"/>
+          <rect x="0" y="0" width="88" height="22" fill="#111114" transform="skewX(-10)"/>
+          <text x="42" y="15" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#00B4F0" letter-spacing="0.9">RANK 8</text>
+        </g>
+      </g>
+
+      <g transform="translate(52, 248)">
+        <rect x="-4" y="-14" width="600" height="39" fill="#111114" fill-opacity="0.055" transform="skewX(-8)"/>
+        <rect x="0" y="-10" width="8" height="31" fill="#9B51E0" transform="skewX(-8)"/>
+        <text x="20" y="5" class="sans" font-size="13" font-weight="900" fill="#111114" letter-spacing="1.2">WEB / 3D</text>
+        <text x="20" y="20" class="mono" font-size="9" fill="#52525E">React · Three.js · GSAP</text>
+
+        <!-- Segmented P4 Gauge Container -->
+        <rect x="214" y="-4" width="268" height="21" fill="#111114" transform="skewX(-12)"/>
+        
+        <rect x="220" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="220" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="245.5" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="245.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="271" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="271" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="296.5" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="296.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="322" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="322" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="347.5" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="347.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="373" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="373" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect class="seg-hot" x="398.5" y="0" width="21" height="13" fill="#9B51E0" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        <rect x="398.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="424" y="0" width="21" height="13" fill="#2A2A35" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        
+      
+        <rect x="449.5" y="0" width="21" height="13" fill="#2A2A35" transform="skewX(-12)" style="animation-delay:0.75s"/>
+        
+      
+
+        <!-- Rank Sticker -->
+        <g transform="translate(496, -5)">
+          <rect x="3" y="3" width="88" height="22" fill="#9B51E0" fill-opacity="0.45" transform="skewX(-10)"/>
+          <rect x="0" y="0" width="88" height="22" fill="#111114" transform="skewX(-10)"/>
+          <text x="42" y="15" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#9B51E0" letter-spacing="0.9">RANK 8</text>
+        </g>
+      </g>
+
+      <g transform="translate(52, 296)">
+        <rect x="-4" y="-14" width="600" height="39" fill="#111114" fill-opacity="0.055" transform="skewX(-8)"/>
+        <rect x="0" y="-10" width="8" height="31" fill="#00C9A7" transform="skewX(-8)"/>
+        <text x="20" y="5" class="sans" font-size="13" font-weight="900" fill="#111114" letter-spacing="1.2">COLLAB</text>
+        <text x="20" y="20" class="mono" font-size="9" fill="#52525E">Git · NixOS · Team Ship</text>
+
+        <!-- Segmented P4 Gauge Container -->
+        <rect x="214" y="-4" width="268" height="21" fill="#111114" transform="skewX(-12)"/>
+        
+        <rect x="220" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="220" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="245.5" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="245.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="271" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="271" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="296.5" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="296.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="322" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="322" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="347.5" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="347.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="373" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="373" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="398.5" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="398.5" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect class="seg-hot" x="424" y="0" width="21" height="13" fill="#00C9A7" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        <rect x="424" y="0" width="21" height="3" fill="#FFFFFF" fill-opacity="0.38" transform="skewX(-12)"/>
+      
+        <rect x="449.5" y="0" width="21" height="13" fill="#2A2A35" transform="skewX(-12)" style="animation-delay:1.00s"/>
+        
+      
+
+        <!-- Rank Sticker -->
+        <g transform="translate(496, -5)">
+          <rect x="3" y="3" width="88" height="22" fill="#00C9A7" fill-opacity="0.45" transform="skewX(-10)"/>
+          <rect x="0" y="0" width="88" height="22" fill="#111114" transform="skewX(-10)"/>
+          <text x="42" y="15" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#00C9A7" letter-spacing="0.9">RANK 9</text>
+        </g>
+      </g>
+
+    <text x="928" y="52" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#111114" letter-spacing="2.4">PARAMETER CHART</text>
+    <line x1="838" y1="60" x2="1018" y2="60" stroke="#111114" stroke-width="2.5"/>
+
+    <g class="rot-ring">
+      <circle cx="928" cy="198" r="108" fill="none" stroke="#111114" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="12 10"/>
+    </g>
+    <polygon points="928.0,167.6 956.9,188.6 945.8,222.6 910.2,222.6 899.1,188.6" fill="none" fill-opacity="0" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/><polygon points="928.0,137.3 985.7,179.2 963.7,247.1 892.3,247.1 870.3,179.2" fill="none" fill-opacity="0" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/><polygon points="928.0,106.0 1015.5,169.6 982.1,272.4 873.9,272.4 840.5,169.6" fill="#111114" fill-opacity="0.92" stroke="#111114" stroke-opacity="1" stroke-width="3"/>
+    <line x1="928" y1="198" x2="928.0" y2="106.0" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/><line x1="928" y1="198" x2="1015.5" y2="169.6" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/><line x1="928" y1="198" x2="982.1" y2="272.4" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/><line x1="928" y1="198" x2="873.9" y2="272.4" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/><line x1="928" y1="198" x2="840.5" y2="169.6" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/>
+    <polygon class="poly-breathe" points="928.0,111.5 1005.0,173.0 973.4,260.5 885.8,256.1 852.8,173.6" fill="#FFD600" fill-opacity="0.86" stroke="#FF3B4E" stroke-width="3"/>
+    <text x="928.0" y="80.0" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#111114" letter-spacing="0.8">BACKEND</text><circle cx="928.0" cy="111.5" r="5" fill="#FF3B4E" stroke="#FFFFFF" stroke-width="1.5"/><text x="1044.0" y="164.3" text-anchor="start" class="sans" font-size="11" font-weight="900" fill="#111114" letter-spacing="0.8">SYSTEMS</text><circle cx="1005.0" cy="173.0" r="5" fill="#FF8A00" stroke="#FFFFFF" stroke-width="1.5"/><text x="999.7" y="300.7" text-anchor="start" class="sans" font-size="11" font-weight="900" fill="#111114" letter-spacing="0.8">SECURITY</text><circle cx="973.4" cy="260.5" r="5" fill="#00B4F0" stroke="#FFFFFF" stroke-width="1.5"/><text x="856.3" y="300.7" text-anchor="end" class="sans" font-size="11" font-weight="900" fill="#111114" letter-spacing="0.8">WEB / 3D</text><circle cx="885.8" cy="256.1" r="5" fill="#9B51E0" stroke="#FFFFFF" stroke-width="1.5"/><text x="812.0" y="164.3" text-anchor="end" class="sans" font-size="11" font-weight="900" fill="#111114" letter-spacing="0.8">COLLAB</text><circle cx="852.8" cy="173.6" r="5" fill="#00C9A7" stroke="#FFFFFF" stroke-width="1.5"/>
+
+    <polygon class="spark" points="752.0,81.0 755.1,88.9 763.0,92.0 755.1,95.1 752.0,103.0 748.9,95.1 741.0,92.0 748.9,88.9" fill="#FF3B4E" style="transform-origin:752px 92px;animation-delay:0.2s;animation-duration:2.2s"/>
+    <polygon class="spark" points="1118.0,84.0 1121.4,92.6 1130.0,96.0 1121.4,99.4 1118.0,108.0 1114.6,99.4 1106.0,96.0 1114.6,92.6" fill="#FFFFFF" style="transform-origin:1118px 96px;animation-delay:0.9s;animation-duration:2.5s"/>
+    <polygon class="spark" points="1112.0,284.0 1114.8,291.2 1122.0,294.0 1114.8,296.8 1112.0,304.0 1109.2,296.8 1102.0,294.0 1109.2,291.2" fill="#111114" style="transform-origin:1112px 294px;animation-delay:1.4s;animation-duration:2.4s"/>
+
+    <g transform="translate(818, 316)">
+      <rect x="0" y="0" width="220" height="24" fill="#111114" transform="skewX(-10)"/>
+      <text x="108" y="16" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFD600" letter-spacing="1.4">EXPRESS · RUST · NIXOS</text>
+    </g>
+  </g>
+</svg>

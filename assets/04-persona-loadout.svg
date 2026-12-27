@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 258" width="1200" height="258" role="img" aria-label="Equipped Stack Loadout">
+  <defs>
+    <pattern id="card-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#111114" fill-opacity="0.06"/>
+    </pattern>
+    <pattern id="ld-stripes" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+      <rect width="26" height="26" fill="#FFD600"/>
+      <rect width="9" height="26" fill="#FFFFFF" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="ld-clip"><rect x="0" y="0" width="1200" height="258" rx="10"/></clipPath>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
+      .gspin0 { animation: s0 14s linear infinite; }
+      .gspin1 { animation: s1 16s linear infinite; }
+      @keyframes s0 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes s1 { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    </style>
+  </defs>
+  <g clip-path="url(#ld-clip)">
+    <rect width="1200" height="258" fill="url(#ld-stripes)"/>
+    <rect width="1200" height="258" fill="none" stroke="#111114" stroke-width="6"/>
+    <g transform="translate(46, 26)">
+      <rect x="5" y="5" width="300" height="38" fill="#FFFFFF" transform="skewX(-10)"/>
+      <rect x="0" y="0" width="300" height="38" fill="#111114" transform="skewX(-10)"/>
+      <text x="146" y="25" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#FFD600" letter-spacing="2">03 // PERSONA DECK</text>
+      <text x="322" y="24" class="mono" font-size="11" font-weight="700" fill="#111114" letter-spacing="1.4">ACTIVE TOOLKIT</text>
+    </g>
+    
+      <g>
+        <rect x="50" y="96" width="260" height="136" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="44" y="90" width="260" height="136" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="44" y="90" width="260" height="136" rx="4" fill="url(#card-dots)" transform="skewX(-4)"/>
+        <rect x="44" y="90" width="260" height="48" fill="#FF3B4E" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <text x="62" y="109" class="mono" font-size="8.8" font-weight="700" fill="#FFFFFF" fill-opacity="0.88" letter-spacing="1.6">DECK // 01</text>
+        <text x="62" y="128" class="sans" font-size="16.5" font-weight="900" fill="#FFFFFF" letter-spacing="1.2">SYSTEMS</text>
+        <g class="gspin0" style="transform-origin:270px 114px">
+          <polygon points="270.0,101.0 281.3,120.5 258.7,120.5" fill="#FFD600" stroke="#111114" stroke-width="1.8"/>
+          <circle cx="270" cy="114" r="2.2" fill="#111114"/>
+        </g>
+        <circle cx="64" cy="160.5" r="2.6" fill="#FF3B4E"/><text x="74" y="164" class="mono" font-size="11" font-weight="700" fill="#111114">Rust · Cargo · FFI</text><circle cx="64" cy="180.5" r="2.6" fill="#FF3B4E"/><text x="74" y="184" class="mono" font-size="11" font-weight="700" fill="#111114">ADB Binary Sync</text><circle cx="64" cy="200.5" r="2.6" fill="#FF3B4E"/><text x="74" y="204" class="mono" font-size="11" font-weight="700" fill="#111114">Wayland · Serial</text>
+      </g>
+
+      <g>
+        <rect x="332" y="96" width="260" height="136" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="326" y="90" width="260" height="136" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="326" y="90" width="260" height="136" rx="4" fill="url(#card-dots)" transform="skewX(-4)"/>
+        <rect x="326" y="90" width="260" height="48" fill="#00B4F0" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <text x="344" y="109" class="mono" font-size="8.8" font-weight="700" fill="#FFFFFF" fill-opacity="0.88" letter-spacing="1.6">DECK // 02</text>
+        <text x="344" y="128" class="sans" font-size="16.5" font-weight="900" fill="#FFFFFF" letter-spacing="1.2">BACKEND</text>
+        <g class="gspin1" style="transform-origin:552px 114px">
+          <polygon points="552.0,101.0 565.0,114.0 552.0,127.0 539.0,114.0" fill="#FFD600" stroke="#111114" stroke-width="1.8"/>
+          <circle cx="552" cy="114" r="2.2" fill="#111114"/>
+        </g>
+        <circle cx="346" cy="160.5" r="2.6" fill="#00B4F0"/><text x="356" y="164" class="mono" font-size="11" font-weight="700" fill="#111114">Go · Express · Node</text><circle cx="346" cy="180.5" r="2.6" fill="#00B4F0"/><text x="356" y="184" class="mono" font-size="11" font-weight="700" fill="#111114">Prisma · PostgreSQL</text><circle cx="346" cy="200.5" r="2.6" fill="#00B4F0"/><text x="356" y="204" class="mono" font-size="11" font-weight="700" fill="#111114">PostGIS · SQLite WAL</text>
+      </g>
+
+      <g>
+        <rect x="614" y="96" width="260" height="136" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="608" y="90" width="260" height="136" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="608" y="90" width="260" height="136" rx="4" fill="url(#card-dots)" transform="skewX(-4)"/>
+        <rect x="608" y="90" width="260" height="48" fill="#9B51E0" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <text x="626" y="109" class="mono" font-size="8.8" font-weight="700" fill="#FFFFFF" fill-opacity="0.88" letter-spacing="1.6">DECK // 03</text>
+        <text x="626" y="128" class="sans" font-size="16.5" font-weight="900" fill="#FFFFFF" letter-spacing="1.2">INTERFACE</text>
+        <g class="gspin0" style="transform-origin:834px 114px">
+          <polygon points="834.0,101.0 846.4,110.0 841.6,124.5 826.4,124.5 821.6,110.0" fill="#FFD600" stroke="#111114" stroke-width="1.8"/>
+          <circle cx="834" cy="114" r="2.2" fill="#111114"/>
+        </g>
+        <circle cx="628" cy="160.5" r="2.6" fill="#9B51E0"/><text x="638" y="164" class="mono" font-size="11" font-weight="700" fill="#111114">TypeScript · React</text><circle cx="628" cy="180.5" r="2.6" fill="#9B51E0"/><text x="638" y="184" class="mono" font-size="11" font-weight="700" fill="#111114">Three.js · GSAP</text><circle cx="628" cy="200.5" r="2.6" fill="#9B51E0"/><text x="638" y="204" class="mono" font-size="11" font-weight="700" fill="#111114">Tailwind · React Native</text>
+      </g>
+
+      <g>
+        <rect x="896" y="96" width="260" height="136" rx="4" fill="#111114" transform="skewX(-4)"/>
+        <rect x="890" y="90" width="260" height="136" rx="4" fill="#FFFFFF" stroke="#111114" stroke-width="2.5" transform="skewX(-4)"/>
+        <rect x="890" y="90" width="260" height="136" rx="4" fill="url(#card-dots)" transform="skewX(-4)"/>
+        <rect x="890" y="90" width="260" height="48" fill="#00C9A7" stroke="#111114" stroke-width="2" transform="skewX(-4)"/>
+        <text x="908" y="109" class="mono" font-size="8.8" font-weight="700" fill="#FFFFFF" fill-opacity="0.88" letter-spacing="1.6">DECK // 04</text>
+        <text x="908" y="128" class="sans" font-size="16.5" font-weight="900" fill="#FFFFFF" letter-spacing="1.2">ENVIRONMENT</text>
+        <g class="gspin1" style="transform-origin:1116px 114px">
+          <polygon points="1116.0,101.0 1127.3,107.5 1127.3,120.5 1116.0,127.0 1104.7,120.5 1104.7,107.5" fill="#FFD600" stroke="#111114" stroke-width="1.8"/>
+          <circle cx="1116" cy="114" r="2.2" fill="#111114"/>
+        </g>
+        <circle cx="910" cy="160.5" r="2.6" fill="#00C9A7"/><text x="920" y="164" class="mono" font-size="11" font-weight="700" fill="#111114">NixOS Flakes</text><circle cx="910" cy="180.5" r="2.6" fill="#00C9A7"/><text x="920" y="184" class="mono" font-size="11" font-weight="700" fill="#111114">Niri Compositor</text><circle cx="910" cy="200.5" r="2.6" fill="#00C9A7"/><text x="920" y="204" class="mono" font-size="11" font-weight="700" fill="#111114">Git · CI/CD · Audit</text>
+      </g>
+  </g>
+</svg>

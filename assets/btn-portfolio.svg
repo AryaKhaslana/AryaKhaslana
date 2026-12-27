@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 68" width="380" height="68" role="img" aria-label="★ PORTFOLIO">
+  <g transform="translate(14, 6)">
+    <rect x="6" y="6" width="348" height="52" fill="#FF3B4E" transform="skewX(-10)"/>
+    <rect x="0" y="0" width="348" height="52" fill="#FFD600" stroke="#111114" stroke-width="3" transform="skewX(-10)"/>
+    <text x="170" y="25" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="900" fill="#111114" letter-spacing="2">★ PORTFOLIO</text>
+    <text x="170" y="42" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" fill="#111114" fill-opacity="0.78" letter-spacing="1">aryachakaa.vercel.app</text>
+  </g>
+</svg>
