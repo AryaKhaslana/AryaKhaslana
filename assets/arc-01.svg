@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 128" width="588" height="128" role="img" aria-label="LINTAS — Android-to-PC mirroring &amp; safe adb sync.">
+  <defs>
+    <pattern id="cd-0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.2" fill="#111114" fill-opacity="0.055"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Liberation Sans', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace; }
+      .pip { animation: pp 2.2s ease-in-out infinite; }
+      @keyframes pp { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    </style>
+  </defs>
+  <g transform="translate(10, 6)">
+    <rect x="7" y="7" width="560" height="112" rx="6" fill="#FF3B4E" fill-opacity="0.65" transform="skewX(-3)"/>
+    <rect x="0" y="0" width="560" height="112" rx="6" fill="#FFFFFF" stroke="#111114" stroke-width="3" transform="skewX(-3)"/>
+    <rect x="0" y="0" width="560" height="112" rx="6" fill="url(#cd-0)" transform="skewX(-3)"/>
+    <rect x="0" y="0" width="16" height="112" fill="#FF3B4E" stroke="#111114" stroke-width="2.2" transform="skewX(-3)"/>
+
+    <rect x="30" y="12" width="154" height="24" fill="#FF3B4E" transform="skewX(-8)"/>
+    <text x="105" y="29" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="1">0 · FOOL</text>
+
+    <rect x="424" y="12" width="114" height="26" fill="#111114" transform="skewX(-8)"/>
+    <text x="479" y="29.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#FFD600" letter-spacing="0.8">RUST</text>
+
+    <circle cx="48" cy="60" r="13" fill="none" stroke="#FF3B4E" stroke-width="2.6"/><circle cx="48" cy="60" r="4.5" fill="#111114"/>
+    <text x="74" y="69" class="sans" font-size="25" font-weight="900" fill="#111114" letter-spacing="0.8">LINTAS</text>
+
+    <text x="414" y="71" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#7A7A88" letter-spacing="0.8">SL</text>
+    <rect x="434" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="445" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="456" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="467" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="478" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="489" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="500" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="511" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="522" y="63" width="8" height="9" fill="#FF3B4E" transform="skewX(-10)"/><rect x="533" y="63" width="8" height="9" fill="#DDD9CE" transform="skewX(-10)"/>
+
+    <text x="32" y="97" class="sans" font-size="15.5" font-weight="700" fill="#44444F">Android-to-PC mirroring &amp; safe adb sync.</text>
+    <circle class="pip" cx="534" cy="92" r="5" fill="#FF3B4E" style="animation-delay:0.00s"/>
+  </g>
+</svg>

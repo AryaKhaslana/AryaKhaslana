@@ -7,20 +7,24 @@
 </p>
 
 <p align="center">
-  <img src="./assets/03-social-links.svg" alt="Social Links — 8 Selected Repositories" width="100%" />
+  <img src="./assets/03-social-links-header.svg" alt="02 // Social Links — Click any card" width="100%" />
 </p>
 
 <p align="center">
-  <sub>
-    <a href="https://github.com/AryaKhaslana/Lintas"><b>00 · Lintas</b></a> ·
-    <a href="https://github.com/AryaKhaslana/mcudeck"><b>01 · MCUDeck</b></a> ·
-    <a href="https://github.com/AryaKhaslana/quotadeck"><b>02 · QuotaDeck</b></a> ·
-    <a href="https://github.com/AryaKhaslana/SolarPUSH"><b>03 · SolarPUSH</b></a> ·
-    <a href="https://github.com/AryaKhaslana/Cinesinema"><b>04 · Cinesinema</b></a> ·
-    <a href="https://github.com/AryaKhaslana/queuepulse"><b>05 · QueuePulse</b></a> ·
-    <a href="https://github.com/AryaKhaslana/devpulse"><b>06 · DevPulse</b></a> ·
-    <a href="https://github.com/AryaKhaslana/InbiscoMitraHub"><b>07 · InbiscoMitraHub</b></a>
-  </sub>
+  <a href="https://github.com/AryaKhaslana/Lintas"><img src="./assets/arc-01.svg" alt="Lintas" width="49.2%" /></a>
+  <a href="https://github.com/AryaKhaslana/mcudeck"><img src="./assets/arc-02.svg" alt="MCUDeck" width="49.2%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AryaKhaslana/quotadeck"><img src="./assets/arc-03.svg" alt="QuotaDeck" width="49.2%" /></a>
+  <a href="https://github.com/AryaKhaslana/SolarPUSH"><img src="./assets/arc-04.svg" alt="SolarPUSH" width="49.2%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AryaKhaslana/Cinesinema"><img src="./assets/arc-05.svg" alt="Cinesinema" width="49.2%" /></a>
+  <a href="https://github.com/AryaKhaslana/queuepulse"><img src="./assets/arc-06.svg" alt="QueuePulse" width="49.2%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AryaKhaslana/devpulse"><img src="./assets/arc-07.svg" alt="DevPulse" width="49.2%" /></a>
+  <a href="https://github.com/AryaKhaslana/InbiscoMitraHub"><img src="./assets/arc-08.svg" alt="InbiscoMitraHub" width="49.2%" /></a>
 </p>
 
 <p align="center">
