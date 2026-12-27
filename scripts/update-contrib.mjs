@@ -4,6 +4,7 @@ import path from "node:path";
 const USERNAME = process.env.GITHUB_USERNAME || "AryaKhaslana";
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
 const OUT_SVG = path.join(REPO_ROOT, "assets/05-contribution-tv.svg");
+const HERO_SVG = path.join(REPO_ROOT, "assets/01-midnight-hero.svg");
 const RISE_B64 = fs.readFileSync(path.join(REPO_ROOT, "scripts/rise-mini.b64"), "utf8").trim();
 
 // Persona 4 Golden palette
@@ -263,7 +264,70 @@ function buildSvg({ cells, total, activeDays, bestStreak, peakDay }) {
 </svg>`;
 }
 
+function wmoToShortLabel(code) {
+  if (code === 0 || code === 1) return "CLEAR";
+  if (code === 2 || code === 3) return "CLOUDY";
+  if (code === 45 || code === 48) return "FOG";
+  if (code >= 51 && code <= 67) return "RAIN";
+  if (code >= 71 && code <= 77) return "SNOW";
+  if (code >= 80 && code <= 82) return "RAIN";
+  if (code >= 95) return "STORM";
+  return "CLEAR";
+}
+
+function getWibDateParts() {
+  const now = new Date();
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Asia/Jakarta",
+    month: "2-digit",
+    day: "2-digit",
+    weekday: "short",
+  }).formatToParts(now);
+  const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
+  return {
+    mmdd: `${map.month}/${map.day}`,
+    day: String(map.weekday || "SUN").toUpperCase().slice(0, 3),
+  };
+}
+
+async function fetchSidoarjoWeather() {
+  try {
+    const res = await fetch(
+      "https://api.open-meteo.com/v1/forecast?latitude=-7.4478&longitude=112.7183&current=weather_code,temperature_2m&timezone=Asia%2FJakarta",
+      { headers: { "User-Agent": "lintas-profile-updater/1.0" } }
+    );
+    if (!res.ok) return { label: "CLEAR", temp: null };
+    const json = await res.json();
+    const code = Number(json?.current?.weather_code ?? 0);
+    const temp = Number.isFinite(json?.current?.temperature_2m)
+      ? Math.round(json.current.temperature_2m)
+      : null;
+    return { label: wmoToShortLabel(code), temp };
+  } catch {
+    return { label: "CLEAR", temp: null };
+  }
+}
+
+async function updateHeroCalendar() {
+  const { mmdd, day } = getWibDateParts();
+  const weather = await fetchSidoarjoWeather();
+  const raw = fs.readFileSync(HERO_SVG, "utf8");
+  const bottom = `${day} · ${weather.label}`;
+  const updated = raw
+    .replace(
+      /(<text id="hero-date"[^>]*>)[^<]*(<\/text>)/,
+      `$1${mmdd}$2`
+    )
+    .replace(
+      /(<text id="hero-weather"[^>]*>)[^<]*(<\/text>)/,
+      `$1${bottom}$2`
+    );
+  fs.writeFileSync(HERO_SVG, updated, "utf8");
+  console.log(`Updated ${HERO_SVG} — date=${mmdd}, weather=${bottom} (${weather.temp ?? "?"}°C)`);
+}
+
 const data = await fetchContributions();
 const svg = buildSvg(data);
 fs.writeFileSync(OUT_SVG, svg, "utf8");
 console.log(`Updated ${OUT_SVG} — total=${data.total}, activeDays=${data.activeDays}, bestStreak=${data.bestStreak}, peak=${data.peakDay.date} (${data.peakDay.count})`);
+await updateHeroCalendar();

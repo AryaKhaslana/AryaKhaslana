@@ -2,7 +2,7 @@ name: Update Persona 4 Contribution Scanner
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,18 +20,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Fetch real contributions and regenerate SVG
+      - name: Fetch real contributions, WIB date, and Sidoarjo weather
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: node scripts/update-contrib.mjs
-      - name: Commit updated SVG if changed
+      - name: Commit updated SVGs if changed
         run: |
-          if [ -n "$(git status --porcelain assets/05-contribution-tv.svg)" ]; then
+          if [ -n "$(git status --porcelain assets/05-contribution-tv.svg assets/01-midnight-hero.svg)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/05-contribution-tv.svg
-            git commit -m "chore(profile): refresh live contribution scanner SVG"
+            git add assets/05-contribution-tv.svg assets/01-midnight-hero.svg
+            git commit -m "chore(profile): refresh live contributions, date, and weather"
             git push
           else
-            echo "No contribution changes to commit."
+            echo "No live profile changes to commit."
           fi
