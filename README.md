@@ -36,6 +36,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/05-contribution-tv.svg" alt="05 // Midnight Activity — Live GitHub Contributions Scanner" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/06-tv-signoff.svg" alt="End of Broadcast Sign-Off" width="100%" />
 </p>
 
