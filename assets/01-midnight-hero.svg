@@ -95,8 +95,8 @@
         <rect x="5" y="5" width="134" height="64" fill="#FF3B4E"/>
         <rect x="0" y="0" width="134" height="64" fill="#FFD600" stroke="#FFFFFF" stroke-width="2.5"/>
       </g>
-      <text id="hero-date" x="61" y="31" text-anchor="middle" class="sans" font-size="27" font-weight="900" fill="#111114">12/30</text>
-      <text id="hero-weather" x="61" y="52" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#111114" letter-spacing="1.1">WED · CLOUDY</text>
+      <text id="hero-date" x="61" y="31" text-anchor="middle" class="sans" font-size="27" font-weight="900" fill="#111114">12/31</text>
+      <text id="hero-weather" x="61" y="52" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#111114" letter-spacing="1.1">THU · RAIN</text>
 
       <g transform="translate(154, 10)">
         <rect x="0" y="0" width="106" height="24" rx="3" fill="#FF3B4E" transform="skewX(-10)"/>
